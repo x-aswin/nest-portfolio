@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Aswin S</title>
+    <title>Aswin S - Contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div class="logo">ASWIN S</div>
+    <header class="d-flex justify-content-between align-items-center px-4 px-md-5 py-3">
+        <div class="logo fw-bold">ASWIN S</div>
         <nav>
-            <ul>
+            <ul class="d-flex gap-4 mb-0 list-unstyled">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="education.html">Education</a></li>
                 <li><a href="projects.html">Projects</a></li>
@@ -19,45 +20,51 @@
         </nav>
     </header>
 
-    <h1 class="page-title" style="margin-top: 100px;">Get In Touch</h1>
+    <div class="container contact-container mt-5 pt-4">
+        <h1 class="page-title text-center mb-5">Get In Touch</h1>
 
-    <div class="contact-container">
-        <div class="contact-card">
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <h2>Contact Information</h2>
-                    <p class="contact-desc">I'm currently looking for new opportunities and collaborations. Feel free to drop a message!</p>
-                    
-                    <div class="info-item-box">
-                        <span class="info-label">Email</span>
-                        <div class="info-value">aswin102004@gmail.com</div>
-                    </div>
+        <div class="contact-card p-4 p-md-5">
+            <div class="row g-5">
+                <div class="col-md-6">
+                    <div class="contact-info">
+                        <h2 class="text-white h3 mb-4">Contact Information</h2>
+                        <p class="contact-desc text-white-50 mb-4">I'm currently looking for new opportunities and collaborations. Feel free to drop a message!</p>
+                        
+                        <div class="info-item-box mb-4">
+                            <span class="info-label text-uppercase small fw-bold text-primary">Email</span>
+                            <div class="info-value text-white h6">aswin102004@gmail.com</div>
+                        </div>
 
-                    <div class="info-item-box">
-                        <span class="info-label">Location</span>
-                        <div class="info-value">Angamaly, Kerala</div>
-                    </div>
+                        <div class="info-item-box mb-4">
+                            <span class="info-label text-uppercase small fw-bold text-primary">Location</span>
+                            <div class="info-value text-white h6">Angamaly, Kerala</div>
+                        </div>
 
-                    <div class="social-links-contact">
-                        <a href="https://github.com/x-aswin" class="badge">GitHub</a>
-                        <a href="https://www.linkedin.com/in/aswin-s-688b5934b/" class="badge">LinkedIn</a>
+                        <div class="social-links-contact d-flex gap-3 mt-5">
+                            <a href="https://github.com/x-aswin" class="badge text-decoration-none px-4 py-2" style="background: linear-gradient(to right, #667eea, #764ba2);">GitHub</a>
+                            <a href="https://www.linkedin.com/in/aswin-s-688b5934b/" class="badge text-decoration-none px-4 py-2" style="background: linear-gradient(to right, #667eea, #764ba2);">LinkedIn</a>
+                        </div>
                     </div>
                 </div>
 
-                <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea placeholder="Your Message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="submit-btn">Send Message</button>
-                </form>
+                <div class="col-md-6">
+                    <form class="contact-form">
+                        <div class="mb-4">
+                            <input type="text" class="form-control bg-dark text-white border-0 p-3" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-4">
+                            <input type="email" class="form-control bg-dark text-white border-0 p-3" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-4">
+                            <textarea class="form-control bg-dark text-white border-0 p-3" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn w-100 py-3 border-0 fw-bold" style="background: linear-gradient(to right, #667eea, #764ba2);">Send Message</button>
+                    </form>
+                </div>
             </div>
         </div>
     </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

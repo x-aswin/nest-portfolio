@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Education - Aswin S</title>
+    <title>Aswin S - Education</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div class="logo">ASWIN S</div>
+    <header class="d-flex justify-content-between align-items-center px-4 px-md-5 py-3">
+        <div class="logo fw-bold">ASWIN S</div>
         <nav>
-            <ul>
+            <ul class="d-flex gap-4 mb-0 list-unstyled">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="education.html" class="active">Education</a></li>
                 <li><a href="projects.html">Projects</a></li>
@@ -19,52 +20,51 @@
         </nav>
     </header>
 
-    <div class="education-container">
-        <h1 class="page-title">Education & Certifications</h1>
-        
-        <!-- Academic Timeline Section -->
-        <div class="education-card">
-            <div class="education-header">
-                <h2>Academic Timeline</h2>
-                <span class="badge">Current</span>
+    <div class="container education-container mt-5 pt-4">
+        <h1 class="page-title text-center mb-5">Education & Certifications</h1>
+        <div class="education-card p-4 p-md-5 mb-5">
+            <div class="education-header d-flex flex-wrap justify-content-between align-items-center mb-4">
+                <h2 class="text-white h3">Academic Timeline</h2>
+                <span class="badge" style="background: linear-gradient(to right, #667eea, #764ba2);">Current</span>
             </div>
             
             <div class="education-item">
-                <div class="education-title">
-                    <h3>Integrated Master of Computer Applications (IMCA)</h3>
-                    <span class="date">2022 – Present</span>
+                <div class="education-title d-flex flex-wrap justify-content-between align-items-center mb-2">
+                    <h3 class="h5 text-white fw-bold">Integrated Master of Computer Applications (IMCA)</h3>
+                    <span class="date text-primary">2022 – Present</span>
                 </div>
-                <div class="institution">De Paul Institute of Science & Technology (DiST), Angamaly</div>
+                <div class="institution text-white-50 mb-3 fst-italic">De Paul Institute of Science & Technology (DiST), Angamaly</div>
                 
                 <div class="education-details">
-                    <ul>
-                        <li>Currently in Semester 8, maintaining a strong focus on advanced software development and system architecture.</li>
-                        <li>Gained hands-on experience in full-stack web development (ASP.NET, PHP) and database management (SQL Server, MariaDB).</li>
-                        <li>Consistently involved in college technical fests, both as a participant and a developer of management tools.</li>
+                    <ul class="ps-0">
+                        <li class="text-white-50 mb-3">Currently in Semester 8, maintaining a strong focus on advanced software development and system architecture.</li>
+                        <li class="text-white-50 mb-3">Gained hands-on experience in full-stack web development (ASP.NET, PHP) and database management (SQL Server, MariaDB).</li>
+                        <li class="text-white-50 mb-3">Consistently involved in college technical fests, both as a participant and a developer of management tools.</li>
                     </ul>
                 </div>
             </div>
         </div>
 
-        <!-- Certifications Section -->
-        <div class="education-card">
-            <div class="education-header">
-                <h2>Certifications & Specialized Training</h2>
+        <div class="education-card p-4 p-md-5">
+            <div class="education-header mb-4">
+                <h2 class="text-white h3">Certifications & Specialized Training</h2>
             </div>
             
             <div class="education-item">
-                <div class="education-title">
-                    <h3>NPTEL: Ethical Hacking</h3>
-                    <span class="organization">National Programme on Technology Enhanced Learning</span>
+                <div class="education-title d-flex flex-wrap justify-content-between align-items-center mb-2">
+                    <h3 class="h5 text-white fw-bold">NPTEL: Ethical Hacking</h3>
                 </div>
+                <div class="organization text-white-50 fst-italic mb-3">National Programme on Technology Enhanced Learning</div>
                 
                 <div class="education-details">
-                    <ul>
-                        <li>Completed comprehensive training on network security, system vulnerabilities, and countermeasures.</li>
+                    <ul class="ps-0">
+                        <li class="text-white-50">Completed comprehensive training on network security, system vulnerabilities, and countermeasures.</li>
                     </ul>
                 </div>
             </div>
         </div>
     </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
